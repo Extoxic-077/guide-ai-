@@ -1,0 +1,15 @@
+{
+  "claim_id": "CLAIM-001",
+  "game": "",
+  "claim": "",
+  "scope": {"platform": [], "mode": null, "region_or_server": null, "game_version": null},
+  "status": "verified|corroborated|community-reported|uncertain|disputed|outdated",
+  "confidence": "high|medium|low",
+  "sources": [{"url": "", "title": "", "source_type": "official|primary_test|specialist_community|community|secondary|competitor", "published_or_updated_at": null, "accessed_at": "YYYY-MM-DD", "supporting_excerpt_or_observation": "", "method": null}],
+  "contradictions": [],
+  "limitations": [],
+  "verified_by": null,
+  "verified_at": null,
+  "expires_or_recheck_after": null,
+  "notes": ""
+}

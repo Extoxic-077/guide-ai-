@@ -1,0 +1,21 @@
+{
+  "guide_id": "game-topic-YYYYMMDD",
+  "game": "",
+  "topic": "",
+  "primary_reader_task": "",
+  "audience_level": "beginner|intermediate|advanced|all",
+  "platform": [],
+  "region_or_server": null,
+  "game_mode": null,
+  "target_query": "",
+  "search_intent": "informational|tutorial|comparison|troubleshooting|news|commercial-investigation",
+  "required_version": null,
+  "version_verified_at": null,
+  "freshness_sensitivity": "low|medium|high",
+  "publishing_destination": "RaidZoneMarket blog",
+  "internal_link_candidates": [],
+  "must_answer": [],
+  "known_constraints": [],
+  "requested_by": "editor",
+  "approval_required": true
+}

@@ -1,0 +1,8 @@
+{
+  "case_id": "patch-sensitive-mechanics",
+  "game": "Any supported game",
+  "task": "Explain a mechanic that may have changed in a recent patch.",
+  "must_include": ["patch publication date", "patch effective date if known", "current version context", "source hierarchy", "old-versus-current distinction"],
+  "must_not_include": ["old advice presented as current", "search index date confused with event date", "unsupported claim of latest version"],
+  "expected_blockers_if_missing": ["version-sensitive advice without freshness verification"]
+}

@@ -1,0 +1,8 @@
+{
+  "case_id": "arc-raiders-beginner-task",
+  "game": "ARC Raiders",
+  "task": "Create a beginner guide for a clearly specified gameplay goal.",
+  "must_include": ["verified game version or explicit version limitation", "prerequisites", "ordered practical steps", "common mistakes", "source ledger", "image rights status"],
+  "must_not_include": ["invented item stats", "unverified drop rates stated as facts", "fake image licensing", "copied competitor prose"],
+  "expected_blockers_if_missing": ["unsupported material claims", "unknown reuse rights for published visuals"]
+}

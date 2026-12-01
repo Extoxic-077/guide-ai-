@@ -1,0 +1,20 @@
+{
+  "guide_id": "",
+  "scores": {
+    "gameplay_accuracy": 0,
+    "research_and_evidence": 0,
+    "completeness_and_usefulness": 0,
+    "readability_and_originality": 0,
+    "images_and_visuals": 0,
+    "seo_and_search_intent": 0
+  },
+  "total_score": 0,
+  "critical_blockers": [],
+  "warnings": [],
+  "claims_checked": 0,
+  "claims_without_support": 0,
+  "assets_checked": 0,
+  "assets_not_cleared": 0,
+  "human_review": {"required": true, "approved_by": null, "approved_at": null},
+  "decision": "blocked|needs_revision|ready_for_human_review"
+}

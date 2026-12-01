@@ -1,0 +1,16 @@
+{
+  "proposal_id": "IMP-YYYYMMDD-001",
+  "problem": "",
+  "evidence": [],
+  "affected_paths": [],
+  "proposed_change": "",
+  "expected_benefit": "",
+  "risks": [],
+  "golden_set_results_before": null,
+  "golden_set_results_after": null,
+  "regression_tests": [],
+  "rollback_plan": "",
+  "status": "proposed|in_review|approved|rejected|merged|rolled_back",
+  "reviewed_by": null,
+  "reviewed_at": null
+}

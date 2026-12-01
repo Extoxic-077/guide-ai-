@@ -1,0 +1,15 @@
+{
+  "source_id": "SRC-001",
+  "name": "",
+  "url": "",
+  "source_type": "official|primary_test|specialist_community|community|secondary|competitor",
+  "topics": [],
+  "useful_for_claim_types": [],
+  "evidence_reviewed": [],
+  "strengths": [],
+  "limitations": [],
+  "reviewed_by": null,
+  "reviewed_at": "YYYY-MM-DD",
+  "confidence_note": "",
+  "recheck_at": null
+}

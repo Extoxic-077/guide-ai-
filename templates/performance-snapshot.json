@@ -1,0 +1,19 @@
+{
+  "guide_id": "",
+  "page_url": "",
+  "source": "Google Search Console|first_party_analytics|other",
+  "date_range": {"start": "YYYY-MM-DD", "end": "YYYY-MM-DD"},
+  "timezone": "",
+  "query_or_segment": null,
+  "impressions": null,
+  "clicks": null,
+  "ctr": null,
+  "average_position": null,
+  "engaged_sessions": null,
+  "engagement_rate": null,
+  "internal_guide_clicks": null,
+  "relevant_marketplace_actions": null,
+  "sample_size": null,
+  "limitations": [],
+  "collected_at": "YYYY-MM-DD"
+}
